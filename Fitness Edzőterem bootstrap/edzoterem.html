@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Fitness Edzőterem</title>
+</head>
+<body class="feherhatter">
+  <header style="font-weight: bold; font-variant: small-caps; font-size: 25px;">
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#"><img src="img/logo.png" alt="logo" class="logo"></a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+                <!---- Navbar ---->
+
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="edzoterem.html">Edzőterem</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="edzok.html">Edzők</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="arlista.html">Árlista</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="kapcsolat.html">Kapcsolat</a>
+              </li>
+            </ul>
+
+            <form class="d-flex search" role="search">
+              <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+              <button class="btn btn-outline-dark search" type="submit">Search</button>
+            </form>
+          </div>
+        </div>
+      </nav>
+      </header>
+
+<!---- Carousel ---->
+
+<div id="carouselExampleIndicators" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="img/carousel1.jpg" class="d-block carouselkep" alt="kép1">
+    </div>
+    <div class="carousel-item">
+      <img src="img/carousel2.jpg" class="d-block carouselkep" alt="kép2">
+    </div>
+    <div class="carousel-item">
+      <img src="img/carousel3.jpg" class="d-block carouselkep" alt="kép3">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<!---- Rólunk ---->
+
+<section class="py-3 py-md-5">
+  <div class="container">
+    <div class="row gy-3 gy-md-4 gy-lg-0 align-items-lg-center">
+      <div class="col-12 col-lg-6 col-xl-5">
+        <img class="img-fluid rounded" loading="lazy" src="img/bemutatkozaskep.jpg" alt="bemutatkozás kép">
+      </div>
+      <div class="col-12 col-lg-6 col-xl-7">
+        <div class="row justify-content-xl-center">
+          <div class="col-12 col-xl-11">
+            <h2 class="mb-3 text-dark">Rólunk</h2>
+            <p class="lead fs-4 text-secondary mb-3">A Fitness Edzőterem 2018-ban nyitotta meg kapuit, azóta pedig a város egyik legkedveltebb edzőterme lett. </p>
+            <p>Az edzőteremben professzionális edzők segítenek a célok elérésében, legyen szó súlycsökkentésről, izomépítésről vagy állóképesség növelésről. Különböző csoportos órák, például jóga, spinning és crossfit is elérhetők.</p> 
+            
+            <p class="mb-5">A Fitness Edzőterem folyamatosan bővíti szolgáltatásait, és kiemelt figyelmet fordít a vendégek egészségére és biztonságára. Rugalmas bérletkonstrukciók és kedvezményes diákbérletek is várják az érdeklődőket. Látogasson el hozzánk, és élje át a mozgás örömét!</p>
+            <div class="row gy-4 gy-md-0 gx-xxl-5X">
+              <div class="col-12 col-md-6">
+                <div class="d-flex">
+                  <div class="me-4 text-primary">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" class="bi bi-gear-fill" viewBox="0 0 16 16">
+                      <path d="M9.405 1.05c-.413-1.4-2.397-1.4-2.81 0l-.1.34a1.464 1.464 0 0 1-2.105.872l-.31-.17c-1.283-.698-2.686.705-1.987 1.987l.169.311c.446.82.023 1.841-.872 2.105l-.34.1c-1.4.413-1.4 2.397 0 2.81l.34.1a1.464 1.464 0 0 1 .872 2.105l-.17.31c-.698 1.283.705 2.686 1.987 1.987l.311-.169a1.464 1.464 0 0 1 2.105.872l.1.34c.413 1.4 2.397 1.4 2.81 0l.1-.34a1.464 1.464 0 0 1 2.105-.872l.31.17c1.283.698 2.686-.705 1.987-1.987l-.169-.311a1.464 1.464 0 0 1 .872-2.105l.34-.1c1.4-.413 1.4-2.397 0-2.81l-.34-.1a1.464 1.464 0 0 1-.872-2.105l.17-.31c.698-1.283-.705-2.686-1.987-1.987l-.311.169a1.464 1.464 0 0 1-2.105-.872l-.1-.34zM8 10.93a2.929 2.929 0 1 1 0-5.86 2.929 2.929 0 0 1 0 5.858z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <h2 class="h4 mb-3">Modernizálódó edzőterem</h2>
+                    <p class="text-secondary mb-0">Edzőtermünkben mindig a legújabb eszközöket találhatod meg.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-12 col-md-6">
+                <div class="d-flex">
+                  <div class="me-4 text-primary">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" class="bi bi-fire" viewBox="0 0 16 16">
+                      <path d="M8 16c3.314 0 6-2 6-5.5 0-1.5-.5-4-2.5-6 .25 1.5-1.25 2-1.25 2C11 4 9 .5 6 0c.357 2 .5 4-2 6-1.25 1-2 2.729-2 4.5C2 14 4.686 16 8 16Zm0-1c-1.657 0-3-1-3-2.75 0-.75.25-2 1.25-3C6.125 10 7 10.5 7 10.5c-.375-1.25.5-3.25 2-3.5-.179 1-.25 2 1 3 .625.5 1 1.364 1 2.25C11 14 9.657 15 8 15Z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <h2 class="h4 mb-3">Nálunk fejlődsz</h2>
+                    <p class="text-secondary mb-0">Edzőtermünk támogatja tagjaink fejlődését és inspirálja őket a legjobb teljesítmény elérésére.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!---- Container ---->
+
+<div class="container fooldalkeret vertical-align-center justify-align-center">
+  <div class="row">
+    <div class="col-sm-6">
+      <h1 class="text-dark foh1">Miért a Fitness Edzőterem?</h1>
+
+      <p class="text-dark">A Fitness Edzőterem tökéletes választás mindazoknak, akik egészségesebb és fittebb életmódra vágynak. Modern felszereltségünk, profi edzőink és barátságos légkörünk garantálja, hogy minden látogatás élvezetes és hatékony legyen.</p>
+        
+        <p class=text-dark>Széles körű órarendünkben mindenki megtalálja a számára megfelelő edzésformát, legyen az kardió, erőnléti tréning vagy jóga. Külön figyelmet fordítunk a kezdőkre, hogy biztonságosan és magabiztosan haladhassanak céljaik felé.</p>
+        <p class="text-dark">Válassza a Fitness Edzőtermet, ahol a közösség támogatása és a professzionális iránymutatás segíti az egészség és a jó közérzet elérését.</p>
+        
+      <!-- Button trigger modal -->
+<button type="button" class="btn btn-dark" data-bs-toggle="modal" data-bs-target="#staticBackdrop">
+  Videó megtekintése
+</button>
+
+<!-- Modal -->
+  <div class="d-flex justify-content-center">
+<div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="staticBackdropLabel">Bemutató videó</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <div class="modalvideo">
+        <iframe width="100%" height="100%" src="https://www.youtube.com/embed/tUykoP30Gb0?si=Mk0_yHRv75YMDVji" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-dark" data-bs-dismiss="modal">Bezárás</button>
+      </div>
+    </div>
+  </div>
+</div>
+  </div>
+      </div>
+      <div class="col-sm-6">
+        <img src="img/fooldalkeretkep.jpg" alt="főoldal keret kép" class="fooldalkeretkep img-fluid">
+      </div>
+    </div>
+  </div>
+</div>
+<br><br><br><br>
+
+<!---- Accordion ---->
+  <h2 class="text-dark h2szoveg">Edzés típusok és jelentéseik:</h2>
+
+<div class="accordion" id="accordionExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+        Cross training
+      </button>
+    </h2>
+    <div id="collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        A Cross training egy edzésmódszer, amely különböző sportágak és mozgásformák kombinálásával fejleszti a teljes testet. <strong>Célja az izomcsoportok egyensúlyának megteremtése, a sérülések megelőzése és a teljesítmény javítása</strong>. Példák: futás, úszás, kerékpározás, súlyzós edzés.
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+        Funkcionális training
+      </button>
+    </h2>
+    <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        A funkcionális tréning egy edzésmódszer, amely az alapvető mozgásminták fejlesztésére és erősítésére fókuszál. <strong>Célja a mindennapi tevékenységek könnyítése, javítása, sérülések megelőzése, és a teljes test erőnlétének növelése</strong> különféle eszközökkel, mint például kettlebell, medicinlabda, és saját testsúly.
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+        TRX edzés
+      </button>
+    </h2>
+    <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        A TRX edzés egy funkcionális tréning, amelyet hevederek segítségével végzünk. <strong>A saját testsúlyt használva növeli az erőt, rugalmasságot, egyensúlyt és stabilitást</strong>. Különböző gyakorlatokat végezhetünk, amelyek minden izomcsoportot megdolgoztatnak, és bármilyen edzettségi szinten alkalmazhatók.
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour"   aria-expanded="false" aria-controls="collapseFour">
+        Hardcore
+      </button>
+    </h2>
+    <div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        A Hardcore training egy intenzív edzésforma, amely magas intenzitású, gyakran extrém fizikai kihívásokra épül. <strong>Célja az erő, állóképesség és kitartás növelése</strong>. Az edzések változatosak, lehetnek crossfit elemek, súlyzós edzések, saját testsúlyos gyakorlatok és HIIT. Jellemzője a nagy terhelés és a rövid pihenőidők.
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive"   aria-expanded="false" aria-controls="collapseFive">
+        Spartan training
+      </button>
+    </h2>
+    <div id="collapseFive" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        A Spartan training egy intenzív edzésprogram, amelyet a Spartan versenyekre való felkészüléshez fejlesztettek ki. Magába foglalja a <strong>kardio, erőnléti és állóképességi edzéseket, valamint akadálypályákon való gyakorlást</strong>. Célja a <strong>teljes test erősítése, a kitartás növelése és a mentális erő fejlesztése</strong>, hogy felkészítse a résztvevőket a versenyek kihívásaira.
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSix"   aria-expanded="false" aria-controls="collapseSix">
+        Stretching
+      </button>
+    </h2>
+    <div id="collapseSix" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        A Stretching training olyan edzésforma, amely a test izmainak nyújtására összpontosít. Célja az izomzat rugalmasságának növelése, a mozgástartomány bővítése és a sérülések megelőzése. Gyakran alkalmazzák bemelegítésként vagy levezetésként más edzések előtt és után. <strong>Hatékony a stressz csökkentésére és a testtartás javítására is</strong>.
+      </div>
+    </div>
+  </div>
+</div>
+
+
+  <!---- Képek halmaza ---->
+
+<p class="pures">
+  <img src="img/yellowsign.png" alt="sárga jel" class="yellowsign">
+  Az alábbi edzés típusokat személyi edzések keretében lehet igénybe venni!</p>
+
+<div class="kepkeret">
+  <img src="img/crosstraining.jpg" alt="cross training" class="kepek img-fluid">
+  <img src="img/funkcionalistraning.jpg" alt="funkcionális training" class="kepek img-fluid">
+  <img src="img/trxedzes.jpg" alt="TRX edzés" class="kepek img-fluid">
+  <img src="img/hardcore.jpg" alt="hardcore edzés" class="kepek img-fluid">
+  <img src="img/spartantraining.jpg" alt="spartan training" class="kepek img-fluid">
+  <img src="img/stretching.jpg" alt="stretching" class="kepek img-fluid">
+</div>
+
+    <!---- Elérhetőség, nyitvatartás ---->
+
+    <header style="background-color: rgb(0, 0, 0)">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-3">
+            <img src="img/logo-white.png" alt="fehér logo" class="logo">
+          </div>
+          <div class="col-lg-4">
+            <br>
+            <h5 class="text-light felkoverszoveg">Elérhetőségek</h5>
+  
+            <ul class="ul-map text-light">
+              <li class="li-map">6724 Szeged, Kossuth Lajos sgrt. 119</li>
+            </ul>
+            <ul class="ul-mail text-light">
+              <li class="li-mail">info@fitnessedzoterem.hu</li>
+            </ul>
+            <ul class="ul-phone text-light">
+              <li class="li-phone">+36 70 475 6586</li>
+            </ul>
+  
+          </div>
+          <div class="col-lg-4">
+            <br>
+            <h5 class="text-light felkoverszoveg">Nyitvatartás</h5>
+  
+            <ul class="nyitvatartas text-light">
+              <li><strong>H-P:</strong> 06:00-22:00</li>
+              <li><strong>Szo-V:</strong> 8:00-20:00</li>
+            </ul>
+  
+          </div>
+        </div>
+      </div>
+  
+    <footer class="text-center text-light">Copyright &copy; 2018-2024 Fitness Edzőterem</footer>
+  </header>      
+
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
